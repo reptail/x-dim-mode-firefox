@@ -31,3 +31,8 @@ The extension layers the original Dim theme colors on top of Lights Out mode usi
 ## Credits
 
 Made by [@juanbuis](https://x.com/juanbuis)
+
+
+## Repo
+
+[Github](https://github.com/juanbuis/x-dim-mode-firefox)
